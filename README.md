@@ -6,7 +6,7 @@
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&color=51E6BE&pause=1000&width=400&lines=End-to-End+Web+Solutions;AI/ML+Integrations;Clean+UI+%2B+SDG+Commitment" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&color=51E6BE&pause=1000&width=430&lines=Full+Stack+Developer;End-to-End+Solution+Solver;Empowering+Digital+Transformation;Cutting-Edge+AI%2FML+Solutions;Intuitive+UX%2FUI+with+Figma;Robust+Full+Stack+Engineering;Innovation+in+Healthcare+Tech;Sustainable+Technology+Leader;Seamless+Cloud+Integrations;Clean+UI+Design+Excellence;Data-Driven+Decision+Making;Future-Ready+SDGs+Platforms" />
 </div>
 
 ## 👤 About Me
